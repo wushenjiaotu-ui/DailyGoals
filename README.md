@@ -70,7 +70,7 @@
 
 ## 版本下载
 
-前往本仓库 **[Releases](https://github.com/wushenjiaotu-ui/DailyGoals/releases)** 下载最新正式签名包 `每日目标-v0.5.0.apk`（`1,250,417` 字节，包名 `com.dsh.dailygoals`，`minSdk 26` / `targetSdk 35`）。
+前往本仓库 **[Releases](https://github.com/wushenjiaotu-ui/DailyGoals/releases)** 下载最新正式签名包 `DailyGoals-v0.5.0.apk`（`1,250,417` 字节，包名 `com.dsh.dailygoals`，`minSdk 26` / `targetSdk 35`）。
 
 ### 真机测试环境
 - 设备机型：Xiaomi 11 Ultra
