@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">每日目标</string>
+    <string name="widget_name">今日目标进度</string>
+    <string name="widget_desc">一眼查看今日目标完成率与待推进清单</string>
+</resources>
